@@ -1,0 +1,30 @@
+:root {
+  color-scheme: dark;
+  --bg:#181c24; --panel:#242a35; --text:#f4f7fa; --muted:#b9c2ce;
+  --line:#4a5260; --accent:#4da6ff; --screen:#0c1118; --button:#364151;
+}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif;display:grid;place-items:center;padding:24px}
+body.light{color-scheme:light;--bg:#edf2f7;--panel:white;--text:#142231;--muted:#46596a;--line:#a9b7c3;--accent:#0076d5;--screen:#e6eef6;--button:#d6e2ee}
+.container{width:min(100%,510px);padding:clamp(20px,5vw,36px);border:1px solid var(--line);border-radius:14px;background:var(--panel);box-shadow:0 16px 50px #0003}
+h1{margin:0;color:var(--accent);font-size:2.5rem;letter-spacing:-.05em}.eyebrow{font-size:.72rem;letter-spacing:.16em;color:var(--muted);font-weight:700}
+.muted,footer{color:var(--muted);font-size:.875rem}
+fieldset{border:1px solid var(--line);border-radius:8px;padding:12px;margin:14px 0}
+legend{color:var(--muted);font-size:.8rem}
+.mode,.options{display:flex;flex-wrap:wrap;gap:12px}
+label{display:inline-flex;align-items:center;gap:8px}input[type=range]{width:100%;accent-color:var(--accent);margin:10px 0}
+input[type=checkbox],input[type=radio]{accent-color:var(--accent)}
+button{font:inherit;cursor:pointer;background:var(--button);color:var(--text);border:1px solid var(--line);padding:11px 14px;border-radius:8px}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.primary{width:100%;background:var(--accent);color:#081927;font-weight:700;border:none;margin:4px 0 15px}
+body.light .primary{color:white}
+.screen{min-height:68px;display:flex;align-items:center;background:var(--screen);color:var(--text);padding:14px;border:1px solid var(--line);border-radius:8px;font:1.1rem/1.6 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;user-select:all}
+.result-label{font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.actions{display:flex;gap:10px}.actions button{flex:1}
+.status{min-height:24px;font-size:.88rem;color:var(--accent)}
+.notice{border:1px solid #bf8a30;padding:12px;border-radius:8px}
+.notice p{font-size:.85rem}footer{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
+footer button{font-size:.85rem}
+[hidden]{display:none!important}
+@media(max-width:450px){body{padding:12px}.mode{display:grid}.options{display:grid;grid-template-columns:1fr 1fr}}

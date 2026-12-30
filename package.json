@@ -1,0 +1,8 @@
+{
+  "name": "securepass-system",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Client-side password and passphrase generator, educational project",
+  "scripts": {"test": "node --test generator.test.cjs"},
+  "engines": {"node": ">=20"}
+}
