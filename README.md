@@ -2,6 +2,8 @@
 
 A browser-based random password and passphrase generator by **Sagar Joseph** (BCA web stack development project). This security-focused revision replaces the earlier classroom dashboard's simulated authentication and unsafe password history.
 
+**[Live demo](https://sagar-joseph.github.io/SecurePass-System/)**
+
 ## What it does
 
 - Random passwords: 12–64 characters, with selectable lowercase, uppercase, digits and symbols. The default is 20 characters.
